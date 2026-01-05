@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mail System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>Register</h2>
+  <input id="rname" placeholder="Name">
+  <input id="remail" placeholder="Email">
+  <input id="rpass" type="password" placeholder="Password">
+  <button onclick="register()">Register</button>
+</div>
+
+<div class="box">
+  <h2>Login</h2>
+  <input id="lemail" placeholder="Email">
+  <input id="lpass" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</div>
+
+<div class="box">
+  <h2>SMTP Config</h2>
+  <input id="host" placeholder="SMTP Host">
+  <input id="port" placeholder="Port">
+  <input id="secure" placeholder="Secure? true/false">
+  <input id="smtp_email" placeholder="SMTP Email">
+  <input id="smtp_pass" placeholder="SMTP Password">
+  <button onclick="saveSMTP()">Save</button>
+</div>
+
+<div class="box">
+  <h2>Send Mail</h2>
+  <input id="to" placeholder="To Email">
+  <input id="subject" placeholder="Subject">
+  <textarea id="body" placeholder="Message"></textarea>
+  <button onclick="sendMail()">Send</button>
+</div>
+
+<div class="box">
+  <h2>Sent Mails</h2>
+  <button onclick="loadSent()">Refresh</button>
+  <pre id="sent"></pre>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
